@@ -25,4 +25,7 @@
 }
 ```
 
-2. Upload the datasets with the command `./upload.defo_raster.api.sh templates/template.defo_raster.json`.
+2. Upload the datasets with the command 
+```bash
+./upload.defo_raster.api.sh templates/template.defo_raster.json
+```
