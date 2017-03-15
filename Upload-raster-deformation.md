@@ -29,3 +29,5 @@
 ```bash
 ./upload.defo_raster.api.sh templates/template.defo_raster.json
 ```
+
+3. When finished, the script will give you the name of the new project with the data added. Open this project to see your data.
