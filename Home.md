@@ -1,1 +1,1 @@
-Welcome to the sdk wiki!
+For instructions on how to use the scripts, please see the entries to the right.
